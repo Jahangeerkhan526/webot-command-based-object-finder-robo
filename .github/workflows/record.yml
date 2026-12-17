@@ -1,0 +1,27 @@
+name: Record Webots run
+on:
+  push:
+    branches: [webots-recording]
+permissions:
+  contents: write
+concurrency: webots-recording
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - name: Run the simulation
+        run: |
+          mkdir -p results
+          docker run --rm -v "$PWD:/project" cyberbotics/webots:R2025a-ubuntu22.04 \
+            bash /project/recording/run.sh 2>&1 | tee results/run.log
+          exit "${PIPESTATUS[0]}"
+      - name: Save the results to this branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results
+          git commit -m "Add recording results" || exit 0
+          git push
