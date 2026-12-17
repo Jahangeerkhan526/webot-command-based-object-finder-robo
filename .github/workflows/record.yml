@@ -4,7 +4,9 @@ on:
     branches: [webots-recording]
 permissions:
   contents: write
-concurrency: webots-recording
+concurrency:
+  group: webots-recording
+  cancel-in-progress: true
 jobs:
   record:
     runs-on: ubuntu-latest
