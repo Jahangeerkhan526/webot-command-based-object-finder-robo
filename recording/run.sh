@@ -3,13 +3,22 @@
 set -eo pipefail
 export DEBIAN_FRONTEND=noninteractive PYTHONUNBUFFERED=1 LIBGL_ALWAYS_SOFTWARE=1
 apt-get update -qq
-apt-get install -y -qq python3-opencv ffmpeg xvfb >/dev/null
+apt-get install -y -qq python3-opencv ffmpeg xvfb unzip >/dev/null
 python3 -c "import cv2, numpy; print('opencv', cv2.__version__, 'numpy', numpy.__version__)"
+
+# Official offline asset cache (downloaded by the workflow), so nothing is fetched during the run.
+mkdir -p ~/.cache/Cyberbotics/Webots ~/.config/Cyberbotics
+rm -rf /tmp/assets-unzip && mkdir /tmp/assets-unzip
+unzip -q /assets/assets.zip -d /tmp/assets-unzip
+ASSETS=$(dirname "$(find /tmp/assets-unzip -type f | head -1)")
+mv "$ASSETS" ~/.cache/Cyberbotics/Webots/assets
+echo "assets installed: $(ls ~/.cache/Cyberbotics/Webots/assets | wc -l) files"
+printf '[Network]\ncacheSize=2048\n' > ~/.config/Cyberbotics/Webots-R2025a.conf
 
 cd /project
 rm -f results/run.mp4
-# Use the protos bundled with Webots instead of downloading them (downloads hung on run 1).
-sed -E 's#"https://raw.githubusercontent.com/cyberbotics/webots/[^/]+/projects/#"webots://projects/#' \
+# Point the copy at Webots R2025a, whose assets are installed offline below.
+sed -E 's#raw.githubusercontent.com/cyberbotics/webots/R20[0-9]{2}[a-z]/#raw.githubusercontent.com/cyberbotics/webots/R2025a/#' \
   worlds/command-base-bot.wbt > worlds/recording.wbt
 grep EXTERNPROTO worlds/recording.wbt
 cat >> worlds/recording.wbt <<'W'

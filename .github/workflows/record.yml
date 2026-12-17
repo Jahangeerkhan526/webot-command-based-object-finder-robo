@@ -13,10 +13,16 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
+      - name: Download the Webots R2025a offline assets
+        run: |
+          mkdir -p /tmp/assets
+          curl -fsSL --retry 5 -o /tmp/assets/assets.zip \
+            https://github.com/cyberbotics/webots/releases/download/R2025a/assets-R2025a.zip
+          ls -la /tmp/assets
       - name: Run the simulation
         run: |
           mkdir -p results
-          docker run --rm -v "$PWD:/project" cyberbotics/webots:R2025a-ubuntu22.04 \
+          docker run --rm -v "$PWD:/project" -v /tmp/assets:/assets:ro cyberbotics/webots:R2025a-ubuntu22.04 \
             bash /project/recording/run.sh 2>&1 | tee results/run.log
           exit "${PIPESTATUS[0]}"
       - name: Save the results to this branch
@@ -26,4 +32,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add results
           git commit -m "Add recording results" || exit 0
+          git pull --rebase origin webots-recording
           git push
