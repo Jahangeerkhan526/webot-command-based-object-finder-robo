@@ -1,0 +1,108 @@
+Unable to find image 'cyberbotics/webots:R2025a-ubuntu22.04' locally
+R2025a-ubuntu22.04: Pulling from cyberbotics/webots
+aece8493d397: Pulling fs layer
+4cda774ad2ec: Pulling fs layer
+775f22adee62: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+5bd037f007fd: Pulling fs layer
+5e3b7ee77381: Pulling fs layer
+8ba59f54148c: Pulling fs layer
+b0a787cc3ad3: Pulling fs layer
+e81fa9cf98c2: Pulling fs layer
+4f4fb700ef54: Already exists
+b0a787cc3ad3: Download complete
+775f22adee62: Download complete
+4cda774ad2ec: Download complete
+5e3b7ee77381: Download complete
+aece8493d397: Download complete
+5bd037f007fd: Download complete
+8ba59f54148c: Download complete
+aece8493d397: Pull complete
+5e3b7ee77381: Pull complete
+e81fa9cf98c2: Download complete
+5bd037f007fd: Pull complete
+4cda774ad2ec: Pull complete
+775f22adee62: Pull complete
+4f4fb700ef54: Pull complete
+e81fa9cf98c2: Pull complete
+8ba59f54148c: Pull complete
+b0a787cc3ad3: Pull complete
+Digest: sha256:f0023e30daf38b172e4e6ad24ed345909bcd9551df34d63d824e121a7cebf099
+Status: Downloaded newer image for cyberbotics/webots:R2025a-ubuntu22.04
+debconf: delaying package configuration, since apt-utils is not installed
+opencv 4.5.4 numpy 1.21.5
+assets installed: 4893 files
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+WARNING: It is not recommended to run Webots as root.
+WARNING: System below the minimal requirements.
+
+Webots has detected that your GPU vendor is 'Mesa'. A recent NVIDIA or AMD graphics adapter is highly recommended to run Webots smoothly. Webots has detected that your computer uses a slow 3D software rendering system. It is strongly recommended to install the latest graphics drivers provided by your GPU manufacturer. Webots will run much faster after the installation of the correct driver.
+
+ - Shadows have been deactivated.
+ - Anti-aliasing has been deactivated.
+ - Main 3D view global ambient occlusion has been de-activated.
+ - Texture quality has been reduced.
+
+You can try to re-activate some OpenGL features from the Webots preferences.
+Warning: stream 69 finished with error: "Server is unable to maintain the header compression context for the connection"
+Warning: stream 71 finished with error: "Server is unable to maintain the header compression context for the connection"
+Warning: stream 73 finished with error: "Server is unable to maintain the header compression context for the connection"
+Warning: stream 75 finished with error: "Server is unable to maintain the header compression context for the connection"
+Warning: stream 77 finished with error: "Server is unable to maintain the header compression context for the connection"
+Warning: stream 79 finished with error: "Server is unable to maintain the header compression context for the connection"
+Warning: stream 81 finished with error: "Server is unable to maintain the header compression context for the connection"
+Warning: stream 83 finished with error: "Server is unable to maintain the header compression context for the connection"
+Warning: stream 85 finished with error: "Server is unable to maintain the header compression context for the connection"
+Warning: stream 87 finished with error: "Server is unable to maintain the header compression context for the connection"
+Warning: stream 89 finished with error: "Server is unable to maintain the header compression context for the connection"
+Warning: stream 91 finished with error: "Server is unable to maintain the header compression context for the connection"
+Warning: stream 65 finished with error: "Connection closed"
+Warning: stream 35 finished with error: "Connection closed"
+Warning: stream 47 finished with error: "Connection closed"
+Warning: stream 61 finished with error: "Connection closed"
+Warning: stream 25 finished with error: "Connection closed"
+Warning: stream 37 finished with error: "Connection closed"
+Warning: stream 55 finished with error: "Connection closed"
+Warning: stream 49 finished with error: "Connection closed"
+Warning: stream 39 finished with error: "Connection closed"
+Warning: stream 67 finished with error: "Connection closed"
+Warning: stream 31 finished with error: "Connection closed"
+Warning: stream 27 finished with error: "Connection closed"
+Warning: stream 57 finished with error: "Connection closed"
+Warning: stream 45 finished with error: "Connection closed"
+Warning: stream 29 finished with error: "Connection closed"
+Warning: stream 41 finished with error: "Connection closed"
+Warning: stream 33 finished with error: "Connection closed"
+Warning: stream 51 finished with error: "Connection closed"
+Warning: stream 59 finished with error: "Connection closed"
+Warning: stream 43 finished with error: "Connection closed"
+Warning: stream 63 finished with error: "Connection closed"
+Warning: stream 53 finished with error: "Connection closed"
+WARNING: E-puck "e-puck" > HingeJoint EPUCK_LEFT_WHEEL > DEF EPUCK_LEFT_WHEEL Solid > DEF EPUCK_WHEEL Pose > Pose  > Shape  > PBRAppearance "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/textures/gctronic_logo.png', error code: 2: Connection closed
+WARNING: E-puck "e-puck" > HingeJoint EPUCK_LEFT_WHEEL > RotationalMotor "left wheel motor": Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/default/worlds/sounds/rotational_motor.wav', error code: 2: Connection closed
+WARNING: E-puck "e-puck" > DEF BATTERY_CONNECTOR Pose > Shape  > Copper "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/copper/copper_base_color.jpg', error code: 2: Connection closed
+WARNING: E-puck "e-puck" > DEF BATTERY_CONNECTOR Pose > Shape  > Copper "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/copper/copper_roughness.jpg', error code: 2: Connection closed
+WARNING: E-puck "e-puck" > DEF BATTERY_CONNECTOR Pose > Shape  > Copper "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/copper/copper_metalness.jpg', error code: 2: Connection closed
+WARNING: E-puck "e-puck" > DEF EPUCK_PLATE Transform > Shape  > PBRAppearance "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/textures/e-puck1_plate_base_color.jpg', error code: 2: Connection closed
+WARNING: E-puck "e-puck" > DEF EPUCK_PLATE Transform > Shape  > PBRAppearance "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/textures/e-puck1_plate_roughness.jpg', error code: 2: Connection closed
+WARNING: E-puck "e-puck" > DEF EPUCK_PLATE Transform > Shape  > PBRAppearance "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/textures/e-puck1_plate_metalness.jpg', error code: 2: Connection closed
+WARNING: E-puck "e-puck" > DEF EPUCK_PLATE Transform > Shape  > PBRAppearance "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/textures/e-puck1_plate_normal.jpg', error code: 2: Connection closed
+WARNING: E-puck "e-puck" > DEF EPUCK_PLATE Transform > Shape  > PBRAppearance "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/textures/e-puck1_plate_occlusion.jpg', error code: 2: Connection closed
+WARNING: E-puck "e-puck" > DEF EPUCK_TURRET Transform > Shape  > PBRAppearance "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/textures/e-puck1_turret_base_color.jpg', error code: 399: Server is unable to maintain the header compression context for the connection
+WARNING: E-puck "e-puck" > DEF EPUCK_TURRET Transform > Shape  > PBRAppearance "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/textures/e-puck1_turret_roughness.jpg', error code: 399: Server is unable to maintain the header compression context for the connection
+WARNING: E-puck "e-puck" > DEF EPUCK_TURRET Transform > Shape  > PBRAppearance "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/textures/e-puck1_turret_metalness.jpg', error code: 399: Server is unable to maintain the header compression context for the connection
+WARNING: E-puck "e-puck" > DEF EPUCK_TURRET Transform > Shape  > PBRAppearance "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/textures/e-puck1_turret_normal.jpg', error code: 399: Server is unable to maintain the header compression context for the connection
+WARNING: E-puck "e-puck" > DEF EPUCK_TURRET Transform > Shape  > PBRAppearance "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/textures/e-puck1_turret_occlusion.jpg', error code: 399: Server is unable to maintain the header compression context for the connection
+WARNING: RectangleArena "rectangle arena" > Parquetry "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/parquetry/chequered_parquetry_base_color.jpg', error code: 399: Server is unable to maintain the header compression context for the connection
+WARNING: RectangleArena "rectangle arena" > Parquetry "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/parquetry/chequered_parquetry_roughness.jpg', error code: 399: Server is unable to maintain the header compression context for the connection
+WARNING: RectangleArena "rectangle arena" > Parquetry "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/parquetry/chequered_parquetry_normal.jpg', error code: 399: Server is unable to maintain the header compression context for the connection
+WARNING: RectangleArena "rectangle arena" > Parquetry "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/parquetry/chequered_parquetry_occlusion.jpg', error code: 399: Server is unable to maintain the header compression context for the connection
+WARNING: RectangleArena "rectangle arena" > BrushedAluminium "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_base_color.jpg', error code: 399: Server is unable to maintain the header compression context for the connection
+WARNING: RectangleArena "rectangle arena" > BrushedAluminium "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_roughness.jpg', error code: 399: Server is unable to maintain the header compression context for the connection
+WARNING: RectangleArena "rectangle arena" > BrushedAluminium "PBRAppearance" > ImageTexture : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/brushed_aluminium/brushed_aluminium_normal.jpg', error code: 399: Server is unable to maintain the header compression context for the connection
+WARNING: TexturedBackground : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/default/worlds/textures/cubic/mountains_right.jpg', error code: 2: Connection closed
+WARNING: TexturedBackground : Cannot download 'https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/default/worlds/textures/cubic/mountains_right.hdr', error code: 2: Connection closed
+ERROR: robot controller did not start within 10 minutes
